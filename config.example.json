@@ -1,0 +1,19 @@
+{
+  "database": {
+    "user": "your_username",
+    "password": "your_password",
+    "server": "localhost",
+    "port": 1433,
+    "database": "your_database_name",
+    "options": {
+      "encrypt": true,
+      "trustServerCertificate": false,
+      "enableArithAbort": true
+    },
+    "pool": {
+      "max": 10,
+      "min": 0,
+      "idleTimeoutMillis": 30000
+    }
+  }
+}
